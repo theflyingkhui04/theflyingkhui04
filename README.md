@@ -13,13 +13,13 @@ Final-year Computer Science student at PTIT, Hanoi. Junior AI Developer at a Jap
 
 ## Projects
 
-### 1. [FlexSDS — Speculative decoding for self-hosted LLMs](https://github.com/theflyingkhui04/do-an-ptit-d22) · Graduation thesis, team of 3
+### 1. [FlexSDS - Speculative decoding for self-hosted LLMs](https://github.com/theflyingkhui04/do-an-ptit-d22)
 Cost-aware draft controller in vLLM. It picks K = 0-4 draft tokens per request from a measured GPU cost profile, batch size, and token-acceptance feedback.
 
-### 2. [BPATMP — Graph-based e-commerce recommender](https://github.com/nguyenmaiductrong/heterogeneous-graph-based-ecom-recsys) · Course project, team of 4
+### 2. [BPATMP - Graph-based e-commerce recommender](https://github.com/nguyenmaiductrong/heterogeneous-graph-based-ecom-recsys)
 A temporal graph model that predicts what users buy next on REES46: 203,063 users, 29,892 products, 10 directed edge types, 32.4M interactions.
 
-### 3. [TNKV-DB — Sparse vector database from scratch](https://github.com/theflyingkhui04/TNKV-DB) · Course project, team of 3, team lead
+### 3. [TNKV-DB - Sparse vector database from scratch](https://github.com/theflyingkhui04/TNKV-DB)
 A small search engine with inverted index, BM25 / TF-IDF, query expansion, and workspaces on Supabase.
 
 ## Tools
